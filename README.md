@@ -1,0 +1,1 @@
+# Covariant-Relativistic-Extension-Sector-Wise-Stress-Energy-Coupling-and-the-Effective-Field-Theory
